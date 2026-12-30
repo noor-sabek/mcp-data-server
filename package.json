@@ -1,0 +1,1 @@
+{"description":"A small, exemplary MCP server in TypeScript over a public countries dataset. Zero runtime dependencies.","engines":{"node":">=22"},"license":"MIT","name":"mcp-data-server","scripts":{"start":"node server.ts","test":"node test-client.ts"},"type":"module","version":"1.0.0"}
